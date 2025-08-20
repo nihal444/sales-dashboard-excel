@@ -21,7 +21,7 @@ This dashboard can help businesses track key metrics and make **data-driven deci
 
 ## 🖼️ Dashboard Preview
 
-![Sales Dashboard](./excel%20sales%20dashboard%20%20.png)
+![Sales Dashboard](Image/excel%20sales%20dashboard%20%20.png)
 
 ---
 
