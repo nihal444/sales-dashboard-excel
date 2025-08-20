@@ -1,4 +1,4 @@
-*# 📊 Sales Dashboard using Excel
+### Sales Dashboard using Excel
 
 ## 📌 Project Summary
 This project showcases a **Sales Dashboard** built using Microsoft Excel.  
@@ -39,6 +39,3 @@ This dashboard can help businesses track key metrics and make **data-driven deci
 3. Explore insights across product lines, cities, and customer types.  
 
 ---
-
-## 📂 Project Structure
-*
